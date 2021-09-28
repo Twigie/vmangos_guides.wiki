@@ -1,4 +1,4 @@
-*** Add Info on making custom spells\
+# How to add custom spells
 ## Important Links
 * https://github.com/stoneharry/WoW-Spell-Editor
 * https://github.com/stoneharry/WoW-Spell-Editor/issues/91
