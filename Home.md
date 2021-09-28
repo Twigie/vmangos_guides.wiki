@@ -8,3 +8,4 @@ Welcome to the vmangos_guides wiki!
 * https://github.com/stoneharry/WoW-Spell-Editor
 * https://github.com/WowDevTools/WDBXEditor
 * https://github.com/brotalnia/scripteditor
+* https://github.com/vmangos/core
