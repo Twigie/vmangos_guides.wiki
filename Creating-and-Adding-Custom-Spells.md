@@ -14,8 +14,10 @@ Create a new mpq, create a folder called DBCFilesClient, find the dbcs that the 
 
 Copy the mpq file that you created and add it to your clients data folder.
 
-
 Now that the client has the new spells we need to add them to the data base. When you started WoW Spell Editor you should have decided on a database to store the info. We will use this sql query to get that row and put it into a format that the vmangos db will like.
+
+[SQL Query](https://github.com/Twigie/vmangos_guides/blob/05a0ffd0b838c4cd5b254d10bd4f19b3746dabd7/spellEditor2vmangosdb.sql)
+
 ## Important Links
 * https://github.com/stoneharry/WoW-Spell-Editor
 * https://github.com/stoneharry/WoW-Spell-Editor/issues/91
