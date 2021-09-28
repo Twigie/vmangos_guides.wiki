@@ -18,6 +18,10 @@ Now that the client has the new spells we need to add them to the data base. Whe
 
 [SQL Query](https://github.com/Twigie/vmangos_guides/blob/05a0ffd0b838c4cd5b254d10bd4f19b3746dabd7/spellEditor2vmangosdb.sql)
 
+Now add the converted sql into the vmangos spell_template table and you should be set
+
+Delete you WDB cache
+
 ## Important Links
 * https://github.com/stoneharry/WoW-Spell-Editor
 * https://github.com/stoneharry/WoW-Spell-Editor/issues/91
