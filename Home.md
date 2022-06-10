@@ -1,6 +1,6 @@
 Welcome to the vmangos_guides wiki!
 ## Table of Contents
-* [Custom Spells](https://github.com/Twigie/vmangos_guides/wiki/Creating-and-Adding-Custom-Spells)
+* [Creating and Adding Custom Spells](https://github.com/Twigie/vmangos_guides/wiki/Creating-and-Adding-Custom-Spells)
 
 
 ## Important Tools
