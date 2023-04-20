@@ -3,7 +3,7 @@ Firstly download the tools in the important links section.
 
 Set up the "WoW Spell Editor"
 
-In order to create a new spell in WoW Spell Editor you will need to copy an existing spell, If a spell exists that remotely resembles the one you want to make copy that one, otherwise select a random spell to copy. Once your new spell is copied you will have to go through many fields to get it how you want it. Some of the fields have confusing names use this link to help understand what everything does [CMangos Spell Wiki](https://github.com/cmangos/issues/wiki/spell_template).
+In order to create a new spell in WoW Spell Editor you will need to copy an existing spell, If a spell exists that remotely resembles the one you want to make copy that one, otherwise select a random spell to copy. Once your new spell is copied you will have to go through many fields to get it how you want it. Some of the fields have confusing names use this link to help understand what everything does [CMangos Spell Wiki](https://github.com/cmangos/issues/wiki/spell_template) (Had to remove Quotes in order to work with heidisql.
 
 Once you have completed editing the spell select export at the top menu, then select export dbc's.
 This will export all the spells into a export folder at the exe's location. 
