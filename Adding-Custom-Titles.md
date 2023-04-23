@@ -29,6 +29,7 @@ bool ChatHandler::HandleCharacterCityTitleCommand(char* args)
     //     PSendSysMessage("Syntax: .title on | off");
     //     return false;
     // }
+    // Change the args from a char to an int that SetCityTitle can accept
     if (args)
         pPlayer->SetCityTitle(args[0] - '0');
     else
@@ -46,6 +47,7 @@ case 35000:
                     {
                       if (m_CastItem)
                       {
+                        // This sets the title based on the ItemID,
                         switch (m_CastItem->GetProto()->ItemId)
                         {
                         case 30000:
