@@ -9,29 +9,29 @@ The server has a SetCityTitle function that we can use to our advantage to set t
 
 The server has a .character citytitle command that we can change so we can just use the command to change the players title.
 So instead of passing on or off as the args we will pass the number that corresponds to the PVP_MEDAL that we set in GlobalStrings.lua
-`bool ChatHandler::HandleCharacterCityTitleCommand(char* args)
-{
-    Player* pPlayer = GetSelectedPlayer();
-    if (!pPlayer)
-    {
-        SendSysMessage(LANG_NO_CHAR_SELECTED);
-        return false;
-    }
-    // sLog.Out(LOG_BASIC, LOG_LVL_MINIMAL, "%s this is the args", args);
+```bool ChatHandler::HandleCharacterCityTitleCommand(char* args)``
+``{``
+    ``Player* pPlayer = GetSelectedPlayer();``
+    ``if (!pPlayer)``
+    ``{``
+        ``SendSysMessage(LANG_NO_CHAR_SELECTED);``
+        ``return false;``
+    ``}``
+    ``// sLog.Out(LOG_BASIC, LOG_LVL_MINIMAL, "%s this is the args", args);``
 
-    // bool value;
-    // if (!ExtractOnOff(&args, value))
-    // {
-    //     PSendSysMessage("Syntax: .title on | off");
-    //     return false;
-    // }
-    if (args)
-        pPlayer->SetCityTitle(args[0] - '0');
-    else
-        pPlayer->RemoveCityTitle();
+    ``// bool value;``
+    ``// if (!ExtractOnOff(&args, value))``
+    ``// {``
+    ``//     PSendSysMessage("Syntax: .title on | off");``
+    ``//     return false;``
+    ``// }``
+    ``if (args)``
+        ``pPlayer->SetCityTitle(args[0] - '0');``
+    ``else``
+        ``pPlayer->RemoveCityTitle();``
 
-    return true;
-}`
+    ``return true;``
+``}```
 
 You can further expand on this by creating an item with an on use spell that triggers the citytitle command based on the item id.
 For example I create a item called 'Grant Title: Developer' this item has the ID of 30000. This item has an on use effect that casts a custom spell I made with the ID of 35000 (See other guide on custom spells). That spell has an effect of SPELL_EFFECT_SCRIPT_EFFECT. In SpellEffects.cpp you can add the below to the switch case of EffectScriptEffect>SPELLFAMILY_GENERIC.
