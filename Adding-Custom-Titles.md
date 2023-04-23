@@ -4,7 +4,7 @@ We will be using the City Protector titles in Vanilla World of Warcraft to add o
 
 ## The Client
 The client reads the titles from the GlobalStrings.lua file that can be found in the patch-2.mpq. Search for PVP_Medal in the file and you will find the current City Protector titles. We can simple add more entries for PVP_Medals to give us access to new titles. Use Ladiks MQP editor to create your own patch-3.mpq with the updated GlobalStrings.Lua. That is all that is needed for the client.
-
+If you want to have an item grant a title you will need to create a new spell and add it to the client. Use spell effect 77 if you are following this guide as this will run a script on the server that will set the title based on the itemID the spell was cast from.
 
 ## The Server
 The server has a SetCityTitle function that we can use to our advantage to set the title of the player. Normally this function gets the players raceID, 1 for humans, and thats how it determines what title to give the player, PVP_MEDAL1=Protector of Stormwind. So when we created our client change if we added a PVP_Medal9 we can tell the server to instead of passing the players raceID to instead just pass the int 9 and this will tell the clients to display that specific title.
