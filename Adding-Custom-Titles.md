@@ -2,6 +2,8 @@
 
 We will be using the City Protector titles in Vanilla World of Warcraft to add our own titles that we can use.
 
+You will need an unlocked client, see the links below on how to do this.
+
 ## The Client
 The client reads the titles from the GlobalStrings.lua file that can be found in the patch-2.mpq. Search for PVP_Medal in the file and you will find the current City Protector titles. We can simple add more entries for PVP_Medals to give us access to new titles. Use Ladiks MQP editor to create your own patch-3.mpq with the updated GlobalStrings.Lua. That is all that is needed for the client.
 If you want to have an item grant a title you will need to create a new spell and add it to the client. Use spell effect 77 if you are following this guide as this will run a script on the server that will set the title based on the itemID the spell was cast from.
@@ -74,4 +76,5 @@ case 35000:
 ```
 
 ## The tools required can be found here:
+[How to unlock Vanilla Client](https://www.ownedcore.com/forums/world-of-warcraft/world-of-warcraft-bots-programs/501200-repost-sig-md5-protection-remover.html)
 https://github.com/Twigie/vmangos_guides/wiki/
