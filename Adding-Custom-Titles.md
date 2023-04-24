@@ -77,4 +77,5 @@ case 35000:
 
 ## The tools required can be found here:
 [How to unlock Vanilla Client](https://www.ownedcore.com/forums/world-of-warcraft/world-of-warcraft-bots-programs/501200-repost-sig-md5-protection-remover.html)
+
 https://github.com/Twigie/vmangos_guides/wiki/
