@@ -10,7 +10,7 @@ This will export all the spells into a export folder at the exe's location.
 
 Open Ladiks Mpq Editor, we will use this tool to create a patch with the dbcs we just generated.
 
-Create a new mpq, create a folder called DBCFilesClient, find the dbcs that the spell editor created and drag them into the folder you create in the mpq editor and thats it.
+Create a new mpq, create a folder called DBFilesClient, find the dbcs that the spell editor created and drag them into the folder you create in the mpq editor and thats it.
 
 Copy the mpq file that you created and add it to your clients data folder.
 
