@@ -10,9 +10,9 @@ This will export all the spells into a export folder at the exe's location.
 
 Open Ladiks Mpq Editor, we will use this tool to create a patch with the dbcs we just generated.
 
-Create a new mpq, create a folder called DBFilesClient, find the dbcs that the spell editor created and drag them into the folder you create in the mpq editor and thats it.
+Create a new mpq for vanilla/classic, create a folder called DBFilesClient, find the dbcs that the spell editor created and drag them into the folder you create in the mpq editor and thats it.
 
-Copy the mpq file that you created and add it to your clients data folder.
+Copy the mpq file that you created and add it to your clients data folder name patch-3.mpq.
 
 Now that the client has the new spells we need to add them to the data base. When you started WoW Spell Editor you should have decided on a database to store the info. We will use this sql query to get that row and put it into a format that the vmangos db will like.
 
